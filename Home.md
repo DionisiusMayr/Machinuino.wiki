@@ -23,7 +23,7 @@ Compiling code from a `.moore` file:
 
     java -jar <path_to_Machinuino.jar> <input_file.moore>
 
-For instance, you can compile the file `doc/example.moore` with the version 1.0 with:
+For instance, you can compile the file `doc/example1.moore` with the version 1.0 with:
 
     java -jar target/Machinuino-1.0-jar-with-dependencies.jar doc/example1.moore
 
@@ -40,4 +40,4 @@ It should generate an successful output message like this:
     Generating graphviz file.
     Graphviz file generated successfully!
 
-And the files `doc/example1.gv` and `doc/example.ino` were generated.
+And the files `doc/example1.gv` and `doc/example1.ino` were generated.
