@@ -1,8 +1,6 @@
 Welcome to the Machinuino wiki!
 ===============================
 
-## Intro
-
 ## Dependencies
 In order to use this compiler, you will need to have installed:
 * [Java 8](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
